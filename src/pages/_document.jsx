@@ -7,7 +7,7 @@ export default function Document() {
       <Head>
         <meta
           name="business-profile-verification"
-          content="k6M9POV8oRbdjAquIdxtf7KldGbEPO1Ar931VjF5A8w"
+          content="Lhfk880ONW6ULHksWGsvrCtMBn4EZRnY2ydUduMLTa4"
         />
         {/* Anti-FOUC: set theme before first paint */}
         <script
