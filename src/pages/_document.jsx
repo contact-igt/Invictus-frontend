@@ -5,6 +5,10 @@ export default function Document() {
   return (
     <Html lang="en" data-theme="dark">
       <Head>
+        <meta
+          name="business-profile-verification"
+          content="k6M9POV8oRbdjAquIdxtf7KldGbEPO1Ar931VjF5A8w"
+        />
         {/* Anti-FOUC: set theme before first paint */}
         <script
           dangerouslySetInnerHTML={{
