@@ -43,6 +43,10 @@ const Footer = () => {
           <Linkedin size={20} />
         </a>
       </div>
+      <nav aria-label="Legal" className="flex gap-5 mt-6 md:mt-0">
+        <a href="/privacy-policy" className="hover:text-[#2AB182] transition-colors">Privacy Policy</a>
+        <a href="/terms-and-conditions" className="hover:text-[#2AB182] transition-colors">Terms &amp; Conditions</a>
+      </nav>
     </footer>
   );
 };
